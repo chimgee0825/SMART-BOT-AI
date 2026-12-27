@@ -1,0 +1,341 @@
+
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050b25">
+  <meta name="description" content="SMART BOT AI - Монгол ухаалаг туслах">
+  <title>SMART BOT AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="app-layout">
+
+  <!-- ЗҮҮН ТАЛЫН MENU -->
+  <aside class="sidebar" id="sidebar">
+
+    <div class="brand">
+      <div class="brand-logo">🤖</div>
+      <h1>SMART BOT <span>AI</span></h1>
+      <p>Монгол ухаалаг туслах</p>
+    </div>
+
+    <button class="new-chat-btn" id="newChat">
+      <span>＋</span>
+      <strong>Шинэ чат</strong>
+      <small>Ctrl + N</small>
+    </button>
+
+    <div class="menu-heading">ҮНДСЭН ЦЭС</div>
+
+    <nav class="side-menu">
+      <button class="nav-item active" data-page="home">
+        <span>⌂</span> Нүүр хуудас
+      </button>
+      <button class="nav-item" data-page="history" id="openHistory">
+        <span>▣</span> Миний чат
+      </button>
+      <button class="nav-item" data-page="settings">
+        <span>⚙</span> Тохиргоо
+      </button>
+      <button class="nav-item" data-page="help">
+        <span>ⓘ</span> Тусламж
+      </button>
+      <button class="nav-item" data-page="about">
+        <span>◉</span> Тухай
+      </button>
+    </nav>
+
+    <div class="menu-heading special-heading">ТУСГАЙ ХУУДАС</div>
+
+    <nav class="side-menu">
+      <button class="nav-item" data-page="crown">
+        <span>🚘</span> Toyota Crown
+      </button>
+      <button class="nav-item" data-page="prius">
+        <span>🚗</span> Toyota Prius
+      </button>
+      <button class="nav-item" data-page="math">
+        <span>▦</span> Математикийн бодлого
+      </button>
+      <button class="nav-item" data-page="history-mn">
+        <span>🏛</span> Монгол улсын түүх
+      </button>
+      <button class="nav-item" data-page="cu">
+        <span>🛒</span> CU Mongolia
+      </button>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="online-dot"></div>
+      <div>
+        <strong>Онлайн</strong>
+        <small>Сервер хэвийн ажиллаж байна</small>
+      </div>
+      <div class="sound-bars">▂▅▇</div>
+    </div>
+
+  </aside>
+
+  <!-- ҮНДСЭН ХЭСЭГ -->
+  <main class="main-area">
+
+    <!-- ДЭЭД ЦЭС -->
+    <header class="topbar">
+      <div class="top-brand">
+        <span class="wave-icon">≋</span>
+        <div>
+          <strong>SMART BOT <span>AI</span></strong>
+          <small>AI Assistant v1.0.0</small>
+        </div>
+      </div>
+
+      <div class="top-actions">
+        <div class="server-status">
+          <span></span> Хэвийн ажиллагаатай
+        </div>
+        <button class="icon-button" aria-label="Мэдэгдэл">♧</button>
+        <button class="profile-button">M</button>
+        <button class="mobile-menu-btn" id="mobileMenu">☰</button>
+      </div>
+    </header>
+
+    <!-- НҮҮР ХУУДАС -->
+    <section class="page-section active" id="page-home">
+
+      <div class="hero-section">
+        <div class="robot-area">
+          <div class="robot-glow"></div>
+          <div class="robot-emoji">🤖</div>
+          <div class="robot-ring"></div>
+        </div>
+
+        <div class="hero-content">
+          <h2>SMART BOT <span>AI</span></h2>
+          <h3>Таны ухаалаг <span>AI</span> туслах</h3>
+          <div class="hero-line"></div>
+          <p>
+            Асуулт асуугаад, мэдээлэл авах, бодлого бодох,
+            мөн өдөр тутмын бүх зүйлд тусална.
+          </p>
+        </div>
+      </div>
+
+      <!-- ҮЙЛЧИЛГЭЭНИЙ КАРТ -->
+      <div class="feature-grid">
+
+        <button class="feature-card purple" data-page="home">
+          <div class="feature-icon">ϟ</div>
+          <h3>Хурдан хариулт</h3>
+          <p>Маш хурдан бөгөөд нарийн хариулт авна</p>
+          <span class="feature-arrow">➜</span>
+        </button>
+
+        <button class="feature-card blue" data-page="home">
+          <div class="feature-icon">♧</div>
+          <h3>Олон мэдлэг</h3>
+          <p>Өөр өөр сэдвээр мэдээлэл авах</p>
+          <span class="feature-arrow">➜</span>
+        </button>
+
+        <button class="feature-card violet" data-page="math">
+          <div class="feature-icon">⚒</div>
+          <h3>Тусгай боломжууд</h3>
+          <p>Бодлого, тооцоо, мэдээлэл хайлт</p>
+          <span class="feature-arrow">➜</span>
+        </button>
+
+        <button class="feature-card cyan" data-page="help">
+          <div class="feature-icon">♧</div>
+          <h3>24/7 тусламж</h3>
+          <p>Ямар ч үед таны туслахад бэлэн</p>
+          <span class="feature-arrow">➜</span>
+        </button>
+
+      </div>
+
+      <!-- ЧАТ ХЭСЭГ -->
+      <section class="chat-section">
+
+        <div class="chat-messages" id="chat">
+          <div class="welcome-message">
+            <strong>Сайн байна уу! 👋</strong>
+            <p>Би SMART BOT AI. Танд юугаар туслах вэ?</p>
+          </div>
+        </div>
+
+        <form class="chat-form" id="chatForm">
+          <button type="button" class="attach-btn" aria-label="Хавсралт">📎</button>
+
+          <textarea
+            id="message"
+            name="message"
+            rows="1"
+            placeholder="Асуултаа бичнэ үү..."
+            autocomplete="off"
+          ></textarea>
+
+          <button type="submit" class="send-btn" id="sendBtn">
+            ➤
+          </button>
+        </form>
+
+        <div class="suggestion-area">
+          <span>✨ Жишээ асуултууд:</span>
+          <button class="suggestion">Toyota Crown мэдээлэл</button>
+          <button class="suggestion">Математикийн бодлого</button>
+          <button class="suggestion">Монгол улсын түүх</button>
+          <button class="suggestion">CU Mongolia</button>
+        </div>
+
+      </section>
+    </section>
+
+    <!-- БУСАД ХУУДАС -->
+    <section class="page-section secondary-page" id="page-history">
+      <h2>Миний чат</h2>
+      <p>Өмнөх харилцан ярианууд энд харагдана.</p>
+      <div id="historyList" class="history-list"></div>
+    </section>
+
+    <section class="page-section secondary-page" id="page-settings">
+      <h2>⚙ Тохиргоо</h2>
+      <p>SMART BOT AI-ийн тохиргооны хэсэг.</p>
+      <div class="simple-panel">Тохиргооны боломжууд удахгүй энд нэмэгдэнэ.</div>
+    </section>
+
+    <section class="page-section secondary-page" id="page-help">
+      <h2>Тусламж</h2>
+      <p>SMART BOT AI-г ашиглах заавар.</p>
+      <div class="simple-panel">Асуултаа чат хэсэгт бичээд илгээнэ үү.</div>
+    </section>
+
+    <section class="page-section secondary-page" id="page-about">
+      <h2>SMART BOT AI</h2>
+      <p>Монгол хэрэглэгчдэд зориулсан ухаалаг туслах.</p>
+      <div class="simple-panel">AI Assistant v1.0.0</div>
+    </section>
+
+    <section class="page-section secondary-page" id="page-crown">
+      <h2>🚘 Toyota Crown</h2>
+      <p>Toyota Crown автомашины мэдээлэл асуугаарай.</p>
+      <button class="page-chat-btn" data-question="Toyota Crown машины тухай дэлгэрэнгүй мэдээлэл өгөөч.">AI-аас асуух</button>
+    </section>
+
+    <section class="page-section secondary-page" id="page-prius">
+      <h2>🚗 Toyota Prius</h2>
+      <p>Toyota Prius автомашины мэдээлэл асуугаарай.</p>
+      <button class="page-chat-btn" data-question="Toyota Prius машины тухай дэлгэрэнгүй мэдээлэл өгөөч.">AI-аас асуух</button>
+    </section>
+
+    <section class="page-section secondary-page" id="page-math">
+      <h2>▦ Математикийн бодлого</h2>
+      <p>Бодлогоо бичээд AI-аар бодуулаарай.</p>
+      <button class="page-chat-btn" data-question="Математикийн бодлого бодож өгөөч.">Бодлого бодох</button>
+    </section>
+
+    <section class="page-section secondary-page" id="page-history-mn">
+      <h2>🏛 Монгол улсын түүх</h2>
+      <p>Монгол улсын түүхийн талаар асуугаарай.</p>
+      <button class="page-chat-btn" data-question="Монгол улсын түүхийг тайлбарлаж өгөөч.">AI-аас асуух</button>
+    </section>
+
+    <section class="page-section secondary-page" id="page-cu">
+      <h2>🛒 CU Mongolia</h2>
+      <p>CU Mongolia-ийн талаар мэдээлэл асуугаарай.</p>
+      <button class="page-chat-btn" data-question="CU Mongolia-ийн талаар мэдээлэл өгөөч.">AI-аас асуух</button>
+    </section>
+
+  </main>
+
+  <!-- БАРУУН ТАЛЫН ЧАТНЫ ТҮҮХ -->
+  <aside class="history-sidebar" id="historySidebar">
+    <div class="history-header">
+      <h3>▣ Чатын түүх</h3>
+      <button id="closeHistory" aria-label="Хаах">×</button>
+    </div>
+
+    <input
+      type="search"
+      id="historySearch"
+      placeholder="⌕ Хайх..."
+    >
+
+    <div class="history-items" id="historyItems">
+      <p class="empty-history">Одоогоор чатны түүх алга.</p>
+    </div>
+
+    <button class="clear-history-btn" id="clearChat">
+      ▣ Бүгдийг устгах
+    </button>
+  </aside>
+
+</div>
+
+<div class="mobile-overlay" id="mobileOverlay"></div>
+
+<script src="/script.js"></script>
+<script src="/enhancements.js"></script>
+
+<script>
+  // Хуудас солих
+  document.querySelectorAll("[data-page]").forEach(button => {
+    button.addEventListener("click", () => {
+      const page = button.dataset.page;
+
+      document.querySelectorAll(".page-section").forEach(section => {
+        section.classList.remove("active");
+      });
+
+      const target = document.getElementById("page-" + page);
+      if (target) target.classList.add("active");
+
+      document.querySelectorAll(".nav-item").forEach(item => {
+        item.classList.toggle("active", item.dataset.page === page);
+      });
+
+      document.getElementById("sidebar").classList.remove("mobile-open");
+      document.getElementById("mobileOverlay").classList.remove("show");
+    });
+  });
+
+  // Чатын түүх нээх
+  document.getElementById("openHistory").addEventListener("click", () => {
+    document.getElementById("historySidebar").classList.add("show");
+  });
+
+  document.getElementById("closeHistory").addEventListener("click", () => {
+    document.getElementById("historySidebar").classList.remove("show");
+  });
+
+  // Гар утасны меню
+  document.getElementById("mobileMenu").addEventListener("click", () => {
+    document.getElementById("sidebar").classList.toggle("mobile-open");
+    document.getElementById("mobileOverlay").classList.toggle("show");
+  });
+
+  document.getElementById("mobileOverlay").addEventListener("click", () => {
+    document.getElementById("sidebar").classList.remove("mobile-open");
+    document.getElementById("mobileOverlay").classList.remove("show");
+  });
+
+  // Тусгай хуудсаас чат руу асуулт дамжуулах
+  document.querySelectorAll(".page-chat-btn").forEach(button => {
+    button.addEventListener("click", () => {
+      const question = button.dataset.question;
+      document.querySelector('[data-page="home"]').click();
+
+      const input = document.getElementById("message");
+      input.value = question;
+      input.focus();
+    });
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d1b">
+  <title>SMART BOT AI | Admin</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <div class="admin-app">
+
+    <header class="admin-header">
+      <div class="brand">
+        <div class="brand-icon">🤖</div>
+        <div class="brand-info">
+          <h2>SMART BOT AI</h2>
+          <span>Удирдлагын систем</span>
+        </div>
+      </div>
+
+      <a href="/" class="admin-home">← Нүүр хуудас</a>
+    </header>
+
+    <main class="admin-main">
+
+      <section class="admin-welcome">
+        <span class="top-label">ADMINISTRATION PANEL</span>
+        <h1>Админ удирдлага</h1>
+        <p>SMART BOT AI системийн төлөв болон мэдээлэл.</p>
+      </section>
+
+      <section class="admin-login card">
+        <h2>🔐 Админ нэвтрэх</h2>
+        <p>Админы эрхээр нэвтрэх токеноо оруулна уу.</p>
+
+        <form id="adminLoginForm">
+          <label for="adminToken">Admin token</label>
+          <input
+            id="adminToken"
+            type="password"
+            placeholder="Админ токен..."
+            autocomplete="current-password"
+            required
+          >
+          <button type="submit" id="adminLoginBtn">
+            Нэвтрэх
+          </button>
+        </form>
+
+        <p id="adminStatus" role="status"></p>
+      </section>
+
+      <section class="admin-dashboard" id="adminDashboard" hidden>
+
+        <div class="admin-section-heading">
+          <h2>Системийн мэдээлэл</h2>
+          <button id="refreshAdmin" type="button">
+            ↻ Шинэчлэх
+          </button>
+        </div>
+
+        <div class="admin-stats">
+
+          <article class="admin-stat card">
+            <span>Серверийн төлөв</span>
+            <strong id="serverStatus">Шалгаж байна...</strong>
+          </article>
+
+          <article class="admin-stat card">
+            <span>AI үйлчилгээ</span>
+            <strong id="aiStatus">Шалгаж байна...</strong>
+          </article>
+
+          <article class="admin-stat card">
+            <span>API холболт</span>
+            <strong id="apiStatus">Шалгаж байна...</strong>
+          </article>
+
+          <article class="admin-stat card">
+            <span>Системийн нэр</span>
+            <strong>SMART BOT AI</strong>
+          </article>
+
+        </div>
+
+        <div class="admin-panel card">
+          <h2>Системийн дэлгэрэнгүй</h2>
+          <div id="systemInfo">
+            Мэдээлэл ачаалж байна...
+          </div>
+        </div>
+
+        <div class="admin-actions card">
+          <h2>Удирдлага</h2>
+
+          <button id="adminLogout" type="button">
+            Гарах
+          </button>
+        </div>
+
+      </section>
+
+    </main>
+
+    <footer class="admin-footer">
+      SMART BOT AI · Administration
+    </footer>
+
+  </div>
+
+  <script src="/admin.js"></script>
+
+</body>
+</html>
